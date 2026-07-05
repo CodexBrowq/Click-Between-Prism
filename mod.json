@@ -1,0 +1,8 @@
+{
+    "id": "click-between-prisms",
+    "name": "Click Between Prisms",
+    "version": "0.1.0",
+    "author": "YourName",
+    "description": "Improves input timing precision by timestamping clicks between physics steps instead of snapping them to the next rendered frame. Independent implementation for PrismLoader.",
+    "loaderVersion": ">=0.1.0"
+}
